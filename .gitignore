@@ -1,0 +1,77 @@
+## .NET / C# / WPF
+
+# 빌드 결과물
+bin/
+obj/
+out/
+
+# Visual Studio 캐시 및 설정
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet 패키지
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# 발행 결과물
+publish/
+**/publish/
+
+# .NET 런타임 생성 파일
+*.rsm
+
+# 빌드 로그
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+## Visual Studio
+
+# 사용자별 설정
+*.vsp
+*.vspx
+*.sap
+
+# 테스트 결과
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.TestResult.xml
+coverage*.xml
+coverage*.json
+*.coveragexml
+
+## Rider / JetBrains
+
+.idea/
+*.sln.iml
+
+## Cursor / VSCode
+
+.vscode/
+*.code-workspace
+
+## Windows
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+## 기타
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
